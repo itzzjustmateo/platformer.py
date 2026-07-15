@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Run Game",
+    "command": "uv",
+    "args": ["run", "python", "main.py"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Lint",
+    "command": "uv",
+    "args": ["run", "ruff", "check"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Format",
+    "command": "uv",
+    "args": ["run", "ruff", "format"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Format Check",
+    "command": "uv",
+    "args": ["run", "ruff", "format", "--check"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Test",
+    "command": "uv",
+    "args": ["run", "pytest"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Test (Coverage)",
+    "command": "uv",
+    "args": ["run", "pytest", "--cov", "--cov-report=term-missing"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Sync Dependencies",
+    "command": "uv",
+    "args": ["sync"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Build Package",
+    "command": "uv",
+    "args": ["build"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]
