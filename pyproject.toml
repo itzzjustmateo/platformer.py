@@ -1,0 +1,14 @@
+[project]
+name = "platformer-python"
+version = "0.1.0"
+description = "Python platformer game"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pygame-ce>=2.5.7",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.21",
+]
