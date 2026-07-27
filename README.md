@@ -2,6 +2,8 @@
 
 A platformer game built with [Pygame CE](https://pyga.me/).
 
+Following [this YouTube tutorial](https://youtu.be/6gLeplbqtqg?si=A8taA1wI6Y4bb69k&t=1538).
+
 ## Requirements
 
 - Python 3.14.6+

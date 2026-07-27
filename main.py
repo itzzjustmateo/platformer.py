@@ -46,7 +46,9 @@ class Player(pygame.sprite.Sprite):
             self.direction = "right"
             self.animation_count = 0
 
-    def loop(self, fps): ...
+    def loop(self, fps):
+        self.move(self.x_vel, self.y_vel)
+        ...
 
 
 def get_background(name):
